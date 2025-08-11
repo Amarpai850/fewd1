@@ -1,0 +1,24 @@
+
+
+h1 {
+    color:green;
+    background-color:red;
+    text-align:center;
+    text-decoration:lightblue underline;
+    text-transform:uppercase;
+    letter-spacing: 5px;
+    text-shadow:rgb(247, 242, 242) 2px 2px 5px;   
+}
+p {
+    text-align-last:justify;
+    text-transform:capitalize;
+    text-indent:20px;
+    word-spacing:5px;
+    font-family:Arial, Helvetica, sans-serif
+    
+}
+body {
+      background-image:url(/home/student/nnm24cs030/2022_Rolls_Royce_Ghost_Black_Badge.jpg);
+      background-size:cover;
+         
+}
